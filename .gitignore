@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+service-account*.json
+wandb/settings
+
+# Training artifacts
+wandb/
+runs/
+logs/
+outputs/
+lightning_logs/
+*.tfevents.*
+
+# Datasets — pulled from HF / R2, not committed
+/data/raw/
+/data/cache/
+/data/processed/
+
+# Model weights & adapters — pushed to R2/HF, never committed
+models/
+checkpoints/
+adapters/
+*.tflite
+*.litert
+*.gguf
+*.safetensors
+*.bin
+*.onnx
+*.pt
+*.ckpt
